@@ -45,6 +45,14 @@ $$
 {\text{count of all numbers}}
 $$
 
+The concept of mean is used in my ml project. 
+One of components of my model is a mean pooling layer and this layer applies the concept of mean 
+to every column of the output of HuBERT-ECG which is the sublayer of my model along with the MLP layer. 
+
+The concept of mean is also used in the data preprocessing code in my ml project.
+
+
+
 $$
 \text{Variance}
 =
