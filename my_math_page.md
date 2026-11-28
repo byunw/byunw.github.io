@@ -54,7 +54,7 @@ $$
 \end{aligned}
 $$
 
-The variance = 
+The variance of the four numbers = 
 
 $$
 the sum of the four numbers / 4 = \frac{0+0+0+0}{4} = \frac{0}{4} = 0
