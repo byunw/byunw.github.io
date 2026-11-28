@@ -60,8 +60,10 @@ $$
 the sum of the four numbers / 4 = \frac{0+0+0+0}{4} = \frac{0}{4} = 0
 $$
 
+standard deviation
+
 $$
-standard deviation = \sqrt{variance}
+ = \sqrt{variance}
 = \sqrt{0} = 0 
 $$
 
@@ -77,8 +79,10 @@ $$
 \end{aligned}
 $$
 
+The variance of the above numbers
+
 $$
-The variance of the above numbers = \frac{16+4+0+36}{4} = \frac{56}{4} = 14
+ = \frac{16+4+0+36}{4} = \frac{56}{4} = 14
 $$
 
 The first set of numbers and the second set of numbers have the same number of numbers and have the same value of mean
