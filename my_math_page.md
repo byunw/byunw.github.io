@@ -67,7 +67,7 @@ $$
 = \sqrt{0} = 0 
 $$
 
-Now consider the numbers $$0, 2, 4, 10$$. Their mean is also: 4.
+Now consider the numbers $$0, 2, 4, 10$$. These numbers looks a lot more spread out but their mean is also: 4.
 Let's calculate the variance of the numbers. 
 
 $$
