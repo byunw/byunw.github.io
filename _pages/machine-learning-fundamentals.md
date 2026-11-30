@@ -88,7 +88,7 @@ $$
 <br>
 
 What is back-propagation?
-Let's first look at the fully-connected neural network.
+Let's first look at the fully-connected neural network (MLP).
 ![Fully connected neural network](../images/fully-connected-neuralnetwork.png)
 
 The fully-connected neural network has initial weights. When the two inputs are fed into the network, 
