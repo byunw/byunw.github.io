@@ -260,6 +260,13 @@ $$
 v_t = \beta_2 v_{t-1} + (1-\beta_2)g_t^2
 $$
 
+이제 AdamW update equation에서 모든 요소를 살펴보았다. 
+
+이제 실제로 내 프로젝트에 있는 optimizer.step()이 AdamW update equation을 따르는지 몸소 검증해보자!
+
+
+
+
 
 
 
