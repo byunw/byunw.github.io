@@ -218,6 +218,10 @@ $$
 $$
 \theta_t = \theta_{t-1} - \eta \frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\epsilon} - \eta\lambda\theta_{t-1}
 $$
+
+AdamW update equation은 엄청 복잡하지는 않다.  
+
+
   
   
 
