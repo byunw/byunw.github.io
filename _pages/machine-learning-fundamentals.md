@@ -224,6 +224,20 @@ AdamW update equation은 엄청 복잡하지는 않다. 그럼 이제 AdamW upda
 $$
 \theta_t = 새로운 parameter 값
 $$
+$$
+\theta_{t-1} = 이전 parameter 값
+$$
+$$
+\eta = learning rate (내 프로젝트에서는 이 값으로 0.00003을 사용하였다)
+$$
+$$
+\lambda = Weight Decay Coefficient (내 프로젝트에서는 이 값으로 0.01을 사용하였다)
+$$
+
+
+
+
+
 
 
 
