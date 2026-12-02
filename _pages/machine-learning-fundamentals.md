@@ -221,6 +221,15 @@ $$
 
 AdamW update equation은 엄청 복잡하지는 않다. 그럼 이제 AdamW update equation의 내부 요소의 의미를 차근 차근 알아보자!
 
+$$
+\theta_t = 새로운 parameter 값
+$$
+
+
+
+
+
+
 
   
   
