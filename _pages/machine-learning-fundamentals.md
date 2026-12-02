@@ -195,6 +195,8 @@ Input: [1,2,3,4], filter = [2,3], stride=1.
 
 Convolution output: [8,13,18]. In this case, the input was downsized.
 
+이 아래부터는 이제 한국에 와 있기 때문에 한국어로 작성하려고 한다.
+
 **Attention mechanism은 무엇인가?**
 
 $$
@@ -205,6 +207,22 @@ $$
 
 이 수식은 자체는 따라가기 별로 어렵지 않은 수식이다. 하지만 이 수식에서 Q,K,V가 무엇을 의미하는지는 이해하기 쉽지 않다.
 이 수식에 대해서 최근에 질문을 받았는데 제대로 답하지 못하였다. 그래서 이 수식에서 Q,K,V가 무엇을 뜻하는지 깊이 이해해보려고 한다.
+
+**AdamW update equation은 무엇인가?**
+
+내가 진행해오던 프로젝트에서 다음 코드를 별 생각없이 사용하고 있었는데 AdamW update equation을 알아보자!.
+  optimizer = AdamW(model.parameters(),lr=3e-5)
+  
+$$
+\theta_t = \theta_{t-1} - \eta \frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\epsilon} - \eta\lambda\theta_{t-1}
+$$
+  
+  
+
+
+
+
+
 
 
 
