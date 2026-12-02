@@ -210,7 +210,7 @@ $$
 
 **AdamW update equation은 무엇인가?**
 
-내가 진행해오던 프로젝트에서 다음 코드를 별 생각없이 사용하고 있었는데 AdamW update equation을 알아보자!.
+내가 진행해오던 프로젝트에서 다음 코드를 별 생각없이 사용하고 있었는데 AdamW update equation을 알아보자!
 
 코드: optimizer = AdamW(model.parameters(),lr=3e-5)
 
