@@ -245,13 +245,12 @@ $$
 $$
 
 $$
-\hat{m}_t = 
+\hat{m}_t = \frac{m_t}{1-\beta_1^t}
 $$
 
 $$
-\hat{v}_t = 
+\hat{v}_t = \frac{v_t}{1-\beta_2^t}
 $$
-
 
 
 
