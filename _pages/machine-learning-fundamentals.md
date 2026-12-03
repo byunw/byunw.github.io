@@ -266,7 +266,7 @@ $$
 
 optimizer.step()은 AdamW equation에 따라서 model parameter를 업데이트 시킨다ㅎㅎ
 주의할 점: 프로젝트의 원래 코드는 다음과 같았는데: optimizer = AdamW(model.parameters(),lr=3e-5), 
-         optimizer.step()이 AdamW equation에 따라서 model parameter를 업데이트 볼떄는 다음 코드를 사용하였다: optimizer = AdamW(model.parameter(),lr=0.01).
+         optimizer.step()이 AdamW equation에 따라서 model parameter를 업데이트 하는지 판단하기 위해서는 다음 코드를 사용하였다: optimizer = AdamW(model.parameter(),lr=0.01).
 
 
 
