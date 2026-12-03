@@ -264,6 +264,12 @@ $$
 
 이제 실제로 내 프로젝트에 있는 optimizer.step()이 AdamW update equation을 따르는지 몸소 검증해보자!
 
+optimizer.step()은 AdamW equation에 따라서 model parameter를 업데이트 시킨다ㅎㅎ
+
+
+
+
+
 
 
 
