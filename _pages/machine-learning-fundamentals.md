@@ -98,8 +98,8 @@ Then, gradient descent can be applied to all the weights of the fully-connected 
 
 What is **dropout?**
 
-HuBERT-ECG has a dropout layer (dropout (p=0.1)). This layer does the change the input matrix but makes each element of the input matrix
-to 0 with probability 0.1 and if the mask becomes 1, the element becomes the original element multiplied by 1.111. 
+HuBERT-ECG has a dropout layer (dropout (p=0.1)). This layer does the change the input matrix dimension but converts each element of the input matrix
+to 0 with probability 0.1 and if the mask becomes 1, the element apprxoimately becomes the original element multiplied by 1.111. 
 
 What is **CrossEntropyLoss?**
 
