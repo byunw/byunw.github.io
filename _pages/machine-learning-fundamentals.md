@@ -268,11 +268,12 @@ optimizer.step()은 AdamW equation에 따라서 model parameter를 업데이트 
 
 
 **LayerNorm은 무엇인가?**
-  HuBERT-ECG는 LayerNorm을 가지고 있다.
-  그러면 이 레이어는 무엇을 하는거인가?
-  이 레이어는 input matrix의 모든 값을 해당 값의 row의 평균값을 뺴고 해당 값의 row의 standard deviation으로 나누고
-  해당 값의 column의 gamma 값으로 곱하고 해당 값의 column의 beta값을 더한다.
-  HuBERT-ECG의 어떤 LayerNorm 레이어는 512개의 gamma 값과 512개의 beta 값을 가지고 있다.
+
+HuBERT-ECG는 LayerNorm을 가지고 있다.
+그러면 이 레이어는 무엇을 하는거인가?
+이 레이어는 input matrix의 모든 값을 해당 값의 row의 평균값을 뺴고 해당 값의 row의 standard deviation으로 나누고
+해당 값의 column의 gamma 값으로 곱하고 해당 값의 column의 beta값을 더한다.
+HuBERT-ECG의 어떤 LayerNorm 레이어는 512개의 gamma 값과 512개의 beta 값을 가지고 있다.
   
    
 
