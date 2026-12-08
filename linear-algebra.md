@@ -123,8 +123,10 @@ This concept comes up frequently in my project.
 In order for two matrixes to be added, the dimensions of two matrixes should be exactly the same. 
 The dimensions of the above 2 matrices are exactly the same.
 
+## What is matrix concatenation? 
 
-
+Matrix concatenation is simple. It is just adding matrices side by side. This concept is different from the concept of matrix addition.
+The concept of matrix concatenation is also used in my project. 
 
 ## What is Eigenvalue and Eigenvector?
 Let
