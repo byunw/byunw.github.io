@@ -98,11 +98,8 @@ Then, gradient descent can be applied to all the weights of the fully-connected 
 
 What is **dropout?**
 
-![droput](../images/dropout.png)
-
-The following diagram is taken from "Dropout: A Simple Way to Prevent Neural Networks from Overfitting".
-What see on the left is a fully-connected neural network. The fully-connected neural network has 2 hidden-layers
-which consist of 10 nodes. What we see on the right side is the result of dropout on the fully-connected neural network on the left side.
+HuBERT-ECG has a dropout layer (dropout (p=0.1)). This layer does the change the input matrix but makes each element of the input matrix
+to 0 with probability 0.1 and if the mask becomes 1, the element becomes the original element multiplied by 1.111. 
 
 What is **CrossEntropyLoss?**
 
