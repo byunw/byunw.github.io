@@ -120,7 +120,8 @@ $$
 
 
 This concept comes up frequently in my project. 
-In order for two matrixes to be added, the dimensions of two matrixes should be exactly the same.
+In order for two matrixes to be added, the dimensions of two matrixes should be exactly the same. 
+The dimensions of the above 2 matrices are exactly the same.
 
 
 
