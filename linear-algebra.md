@@ -118,8 +118,9 @@ $$
 \end{bmatrix}
 $$
 
-The output of a fully-connected neural network can be expressed in the form of matrix multiplication + matrix.
 
+This concept comes up frequently in my project. 
+In order for two matrixes to be added, the dimensions of two matrixes should be exactly the same.
 
 
 
