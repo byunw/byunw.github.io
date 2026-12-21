@@ -12,8 +12,9 @@ Problem Statement: Classifying single-lead ECG recordings into four classes: Nor
 
 Dataset: 
 
-- every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples. 
--4 classes: Normal, AF, Other Rhythm, Noisy. 
+- every 8,528 mat file is 300 Hz but the length of each file differs The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the disk)
+-4 classes: Normal, AF, Other Rhythm, Noisy
+  
 
 
 The original dataset had 8,528 1-lead ECGs and their truth labels (N,A,O,~). 
