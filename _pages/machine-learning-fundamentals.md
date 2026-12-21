@@ -39,17 +39,12 @@ $$
 $$
 
 $$
-\text{Mean}
-= 
-\frac{\text{sum of all numbers}}
-{\text{count of all numbers}}
+\text{Median} =
+\begin{cases}
+\text{The middle number} & \text{if } n \text{ is odd} \\[6pt]
+\text{The average of the two middle numbers} & \text{if } n \text{ is even}
+\end{cases}
 $$
-
-$$
-\text{Median}
-= the middle number when the numbers are sorted (with an even count of the numbers, median is the average of the two middle numbers)
-$$
-
 
 
 
