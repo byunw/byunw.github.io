@@ -5,7 +5,7 @@ author_profile: false
 ---
 
 
-Contributor: Woosuk Byun (변우석). I received a master in computer science (machine leanring) from Rochester Institute of Technology. 
+Contributor: Woosuk Byun (변우석). I received a master in computer science (machine learning) from Rochester Institute of Technology. 
 
 Problem Statement: Classifying single-lead ECG recordings into four classes: Normal (N), Atrial Fibrillation (A), Other Rhythm (O), and Noisy (~). 
 
@@ -13,7 +13,7 @@ System: My system has a 48GB memory and a CPU and a GPU (on the same chip).
 
 Dataset: 
 
-every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the disk). 4 classes: Normal, AF, Other Rhythm, Noisy. 
+every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the disk).  
   
 
 
@@ -45,8 +45,6 @@ This 512x1123 matrix is fed into the GeluActivation layer whose output has the d
 To be written more soon. 
 
 Evaluation: To be written soon.
-
-Model Deployment: To be written soon.
 
 
 
