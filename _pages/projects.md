@@ -9,6 +9,7 @@ Contributor: Woosuk Byun (변우석). I received a master in computer science (m
 
 Problem Statement: Classifying single-lead ECG recordings into four classes: Normal (N), Atrial Fibrillation (A), Other Rhythm (O), and Noisy (~). 
 
+System: My system has a 48GB memory and a CPU and a GPU (on the same chip).
 
 Dataset: 
 
