@@ -46,7 +46,11 @@ $$
 \end{cases}
 $$
 
-
+$
+\text{Mode}
+=
+\text{the number that appears most frequently in the set of numbers}
+$$
 
 $$
 \text{Variance}
