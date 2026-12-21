@@ -45,11 +45,11 @@ $$
 {\text{count of all numbers}}
 $$
 
-The concept of mean is used in my ml project. 
-One of components of my model is a mean pooling layer and this layer applies the concept of mean 
-to every column of the output of HuBERT-ECG which is the sublayer of my model along with the MLP layer. 
+$$
+\text{Median}
+= the middle number when the numbers are sorted (with an even count of the numbers, median is the average of the two middle numbers)
+$$
 
-The concept of mean is also used in the data preprocessing code in my ml project.
 
 
 
