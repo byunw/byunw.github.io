@@ -1,6 +1,7 @@
 ---
 permalink: /projects/
 layout: single
+title: "Single-Lead ECG Classification"
 author_profile: false
 ---
 
