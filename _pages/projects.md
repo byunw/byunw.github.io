@@ -13,7 +13,8 @@ System: My system has a 48GB memory, a SSD and a CPU and a GPU (on the same chip
 
 Dataset: 
 
-every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the disk).  
+every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the SSD) and each 1 lead ECG has a label (N,A,O,~).  
+
   
 
 
