@@ -6,29 +6,29 @@ author_profile: false
 ---
 
 
-## Contributor: 
+## Contributor
 
 Woosuk Byun (변우석). I received a master in computer science (machine learning) from Rochester Institute of Technology. 
 
-## Problem Statement: 
+## Problem Statement
 
 Classifying single-lead ECG recordings into four classes: Normal (N), Atrial Fibrillation (A), Other Rhythm (O), and Noisy (~). 
 
-## System: 
+## System
 
 My system has a 48GB memory, a SSD and a CPU and a GPU (on the same chip). 
 
-## Dataset: 
+## Dataset
 
 every 8,528 mat file is 300 Hz but the length of each file differs. The longest is 18,286 samples and the shortest is 2,714 samples (each sample's unit is µV and each sample is stored as 2 bytes on the SSD) and each 1 lead ECG has a label (N,A,O,~) on the SSD too. 5,050 ECGs are labeled as N. 738 ECGs are labeled as A. 2,456 ECGs are labeled as O. 284 ECGs are labeled as ~. The training dataset had 5,969 samples and had approximately the same distribution of N,A,O,~ as that of the original dataset. The validation dataset had 1,279 data samples and had approximately the same distribution of N,A,O,~ of the original dataset. The test dataset had 1,280 data samples and had approximately the same distribution of N,A,O,~ of the original dataset. 
 
-## Data Preprocessing: 
+## Data Preprocessing
 
 Out of all the training 1-lead ECGs, 4163 1-lead ecgs have a length of 9,000, 
 1,107 1-lead ecgs have a length longer than 9,000. 699 1-lead ecgs have a length shorter than 9,000 
 (Each values of every 1-lead ECG in the training set are represented in 2 bytes on the disk). 
                     
-## Training:
+## Training
 
 My GoogleColab consists of 4 cells. Let's talk about what each cell does in this section.
 The code in the first cell copies 3 files and a folder to /content.
@@ -46,7 +46,7 @@ This 512x1123 matrix is fed into the GeluActivation layer whose output has the d
 
 To be written more soon. 
 
-## Evaluation: 
+## Evaluation
 
 To be written soon.
 
