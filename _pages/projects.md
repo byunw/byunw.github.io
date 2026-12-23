@@ -25,7 +25,9 @@ every 8,528 mat file is 300 Hz but the length of each file differs. The longest 
 ## Data Preprocessing
  5,977 of 8528 ecgs have the length of exactly 9000. 1,584 of 8528 ecgs have the length longer than 9000. 967 of 8,528 ecgs have the length shorter than 9000.
  Each sample of all the ecgs are represented as 2 bytes on the SSD. 
+ The corresponding ecg will be loaded onto the CPU managed ram from the SSD and it will be converted into float32. Then, each ecg value will be normalized.
  
+   
      
 ## Training
 
